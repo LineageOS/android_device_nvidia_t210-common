@@ -33,6 +33,23 @@
       "message": "@Martin Please leave a CR+1/V+ to indicate it\u0027s \"ready\" and \"works\" respectively.",
       "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "40e6da6e_b8d9756e",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-09-27T19:10:38Z",
+      "side": 1,
+      "message": "This cannot go in as-is. The assumption that this does not affect tegra210b01 is wrong. The common tree supports both original t210 and the newer b01. The foster target supports everything from the 2015 variants to the 2019 variants.\n\nI also don\u0027t want to blanket replace everything. My first thought is to extract the two b01 nvdec firmwares to unique names and change the driver to use them on b01 devices. But we need to do some more research first. This is something I wouldn\u0027t have ever thought would have diverged, so it\u0027s definitely a good heads up.",
+      "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
