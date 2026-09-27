@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e21a1cd6_d056ced3",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38133
+      },
+      "writtenOn": "2026-09-27T13:26:46Z",
+      "side": 1,
+      "message": "Hi Nolen,\n\nFollowing up on https://github.com/LineageOS/issues/issues/436, where Aaron mentioned that the 2015/2017 SHIELDs still have inconsistent secure playback: I think I found the cause for those.\n\nt210-common\u0027s extract/file.list takes all Tegra firmware from stock-t210, which is an mdarcy OTA. NVIDIA later updated the T210 secure NVDEC ucode (nvhost_nvdec020{,_prod}.fw) and mdarcy never got that update, so darcy and foster_e ship stale secure ucode. On my darcy (22.2), switching the source to stock-foster took encrypted-sample decode errors from 4.09% to 0.00% (A-B-A over four reboots), and Widevine playback is clean on VP9, H.264 and H.265.\n\nThis is independent of the libgui timeout fix: my build still had the 20/20 ms values.\n\nChange: https://review.lineageos.org/c/LineageOS/android_device_nvidia_t210-common/+/505115 (lineage-22.2 only; 23.2+ no longer ships those files). It should also address https://gitlab.com/LineageOS/issues/android/-/issues/8346.\n\nHappy to test anything or provide logs.\n\nThanks,\nMartin",
+      "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
