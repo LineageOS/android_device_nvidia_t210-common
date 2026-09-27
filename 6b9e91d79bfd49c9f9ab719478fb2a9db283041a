@@ -50,6 +50,24 @@
       "message": "This cannot go in as-is. The assumption that this does not affect tegra210b01 is wrong. The common tree supports both original t210 and the newer b01. The foster target supports everything from the 2015 variants to the 2019 variants.\n\nI also don\u0027t want to blanket replace everything. My first thought is to extract the two b01 nvdec firmwares to unique names and change the driver to use them on b01 devices. But we need to do some more research first. This is something I wouldn\u0027t have ever thought would have diverged, so it\u0027s definitely a good heads up.",
       "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "e669d90b_f7cf054b",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38133
+      },
+      "writtenOn": "2026-09-27T21:57:50Z",
+      "side": 1,
+      "message": "Thank you for catching my mistake.\n\nThrough SHIELD Experience 9.1.1 the MD5 hashes are identical between darcy and mdarcy for the secure NVDEC ucode and the audio DSP firmware (the eight .elf files in t210-common) and diverge at 9.2.0 when darcy got new versions of both. In tegra-common, liboemcrypto, the GPU libraries (libcuda, libglcore, libEGL_tegra, libnvglsi, libnvrmapi_tegra, libnvidia-glvkspirv, libnvidia-ptxjitcompiler, libnvcucompat) and the camera libraries (libnvfnetstorehdfx, libnvmm_camera_v3, libnvodm_imager) also diverge at 9.2.0, and libwvhidl differs in every release back to 8.2.1. I haven\u0027t had any issues with any of the tegra-common libraries. My darcy plays Widevine L1 cleanly with the mdarcy copies of the DRM and GPU libraries, and the NVDEC ucode is the only problem I found. I have a darcy with board version a04 and would be happy to test any T210 patchset.\n\nShould I abandon this change or leave it open for a reworked version? Let me know if there is anything I can do to help.",
+      "parentUuid": "40e6da6e_b8d9756e",
+      "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
