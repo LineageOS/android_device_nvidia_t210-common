@@ -16,6 +16,24 @@
       "message": "@martin sadly on mdarcy I get garbled content with that exact test case + this change and vendor extraction - https://photos.app.goo.gl/DLCrDQk73GU49eAj6\n\nLooks like we need to split these somehow ...",
       "revId": "eb14e44b15ae0badb79d75d549bed60cf579f9b4",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "8e190685_d6d7350a",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 2
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-09-28T17:30:53Z",
+      "side": 1,
+      "message": "we are splitting the firmwares and working on kernel side detection, stay tuned",
+      "parentUuid": "05b80b1b_391a1ff2",
+      "revId": "eb14e44b15ae0badb79d75d549bed60cf579f9b4",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
