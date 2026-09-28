@@ -86,6 +86,24 @@
       "parentUuid": "e669d90b_f7cf054b",
       "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "703e5b8b_499a4d01",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38133
+      },
+      "writtenOn": "2026-09-28T07:37:48Z",
+      "side": 1,
+      "message": "Patch set 2 is limited to the two NVDEC firmware files.\n\nI tested it on darcy (a04) with a fresh build of upstream lineage-22.2 plus patch set 2 and no other changes. Secure VP9 decode is clean, and swapping only those two files back to the mdarcy versions brings the corruption back:\n\n    NVDEC ucode          Sintel\n    T210 (patch set 2)   0\n    T210B01 (mdarcy)     76\n    T210 again           0\n\n(NVDEC \"Error in ParseCompressedVP9\" lines per ~100 s run; the secure decoder was in use in every run.)\n\nFor testing on mdarcy/sif: \"Sintel\" on the YouTube Movies channel (https://www.youtube.com/watch?v\u003dMeFoUwes8nE) is Widevine-protected and free to play after $0.00 purchase. This plays it for 100 s and counts NVDEC\u0027s VP9 parse errors:\n\n    SERIAL\u003d\u003cserial from adb devices\u003e\n    adb -s \"$SERIAL\" logcat -c\n    timeout 100 adb -s \"$SERIAL\" logcat \u003e wv.log \u0026\n    adb -s \"$SERIAL\" shell am start -a android.intent.action.VIEW -d \"https://www.youtube.com/watch?v\u003dMeFoUwes8nE\" -p com.google.android.youtube.tv\n    wait $!\n    echo \"secure decoder: $(grep -c decode.secure wv.log)  VP9 parse errors: $(grep -c \u0027Error in ParseCompressedVP9\u0027 wv.log)\"\n\nA run only counts if \"secure decoder\" is above 0. Any parse errors mean corrupt secure decode; a clean run shows 0.\n\nI\u0027m happy to test any other T210 patch set on darcy.",
+      "parentUuid": "ab82494b_1e86bb87",
+      "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
