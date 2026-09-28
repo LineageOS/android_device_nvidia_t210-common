@@ -68,6 +68,24 @@
       "parentUuid": "40e6da6e_b8d9756e",
       "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "ab82494b_1e86bb87",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-09-28T04:07:44Z",
+      "side": 1,
+      "message": "The change needs limited to only the two firmware files in question. Then a build using that needs verified on mdarcy and/or sif. I don\u0027t have much in the way of drm services to verify with anymore. But I can try to get an experimental build made so other people can check.\n\nFwiw, several of the libraries differ due to the dolby audio and video support on mdarcy/sif. But they cleanly fall back to not exposing that support when the tee doesn\u0027t approve it, so they work on all variants.",
+      "parentUuid": "e669d90b_f7cf054b",
+      "revId": "6b9e91d79bfd49c9f9ab719478fb2a9db283041a",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
