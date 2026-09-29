@@ -33,6 +33,23 @@
       "message": "all good on mdarcy",
       "revId": "21b0ac17affa5273306a3c217bc87a82bb8eb861",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "d60a76c2_60dc61d2",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-09-29T00:40:39Z",
+      "side": 1,
+      "message": "Alright, lets see how much this fixes. Thanks for tracking this piece down. I\u0027d have likely never looked at the firmware.",
+      "revId": "21b0ac17affa5273306a3c217bc87a82bb8eb861",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
