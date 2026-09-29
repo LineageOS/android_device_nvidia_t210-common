@@ -16,6 +16,23 @@
       "message": "Tested PS7 + 505354 on darcy with the Sintel test (https://www.youtube.com/watch?v\u003dMeFoUwes8nE): clean picture, 0 ParseCompressedVP9 errors. Uploaded patchset 8 with a minor addition to install the two _tegra210b01 files.",
       "revId": "21b0ac17affa5273306a3c217bc87a82bb8eb861",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "c71bd781_59f542f4",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 8
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-09-29T00:36:56Z",
+      "side": 1,
+      "message": "all good on mdarcy",
+      "revId": "21b0ac17affa5273306a3c217bc87a82bb8eb861",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
