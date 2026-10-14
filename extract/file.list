@@ -1,7 +1,4 @@
 # Firmware
-stock-t210	vendor/firmware/tegra21x/nvhost_nvdec020_ns.fw		firmware/tegra21x/
-stock-t210	vendor/firmware/tegra21x/nvhost_nvenc050.fw		firmware/tegra21x/
-stock-t210	vendor/firmware/tegra21x/nvhost_nvjpg010.fw		firmware/tegra21x/
 stock-t210	vendor/firmware/xusb/tegra210b01_xusb_firmware		firmware/xusb/
 
 # Bootloader

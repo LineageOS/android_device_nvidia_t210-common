@@ -23,9 +23,6 @@ PRODUCT_PACKAGES += \
 
 # General firmware
 PRODUCT_COPY_FILES += \
-    $(T210_DOWNSTREAM_PATH)/tegra21x/nvhost_nvdec020_ns.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra210/nvdec.bin \
-    $(T210_DOWNSTREAM_PATH)/tegra21x/nvhost_nvenc050.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra210/nvenc.bin \
-    $(T210_DOWNSTREAM_PATH)/tegra21x/nvhost_nvjpg010.fw:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra210/nvjpg.bin \
     $(T210_DOWNSTREAM_PATH)/xusb/tegra210b01_xusb_firmware:$(TARGET_COPY_OUT_VENDOR)/firmware/nvidia/tegra210b01/xusb.bin
 
 
