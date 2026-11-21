@@ -188,6 +188,9 @@
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_en 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_type 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_index 0660 system system
+# Limit the generic rate and trigger controls to the Cros-EC IIO children.
+/sys/devices/7000c400.i2c/i2c-1/1-001e/cros-ec-ctl.*/cros-ec-sensors.*/iio:device* frequency 0660 system system
+/sys/devices/7000c400.i2c/i2c-1/1-001e/cros-ec-ctl.*/cros-ec-ring.*/iio:device* trigger/current_trigger 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_flush 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_enabled 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_watermark 0660 system system
@@ -204,6 +207,17 @@
 /sys/bus/iio/devices/iio:device* scan_elements/in_accel_x_index 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_accel_y_index 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_accel_z_index 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_id_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_flag_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_x_ring_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_y_ring_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_z_ring_en 0660 system system
+# The Cros-EC ring HAL sorts channels by their read-only scan indexes.
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_id_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_flag_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_x_ring_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_y_ring_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_z_ring_index 0440 system system
 /sys/bus/iio/devices/iio:device* in_accel_x_scale 0660 system system
 /sys/bus/iio/devices/iio:device* in_accel_y_scale 0660 system system
 /sys/bus/iio/devices/iio:device* in_accel_z_scale 0660 system system
