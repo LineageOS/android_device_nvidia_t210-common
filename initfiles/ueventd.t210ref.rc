@@ -185,9 +185,22 @@
 /sys/bus/iio/devices/iio:device* buffer/enable 0660 system system
 /sys/bus/iio/devices/iio:device* buffer/length 0660 system system
 /sys/bus/iio/devices/iio:device* sampling_frequency 0660 system system
+/sys/bus/iio/devices/iio:device* frequency 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_en 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_type 0660 system system
 /sys/bus/iio/devices/iio:device* scan_elements/in_timestamp_index 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_(null)_flag_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_(null)_id_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_x_ring_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_y_ring_en 0660 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_z_ring_en 0660 system system
+# The Cros-EC ring HAL sorts channels by their read-only scan indexes.
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_(null)_flag_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_(null)_id_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_x_ring_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_y_ring_index 0440 system system
+/sys/bus/iio/devices/iio:device* scan_elements/in_accel_z_ring_index 0440 system system
+/sys/bus/iio/devices/iio:device* trigger/current_trigger 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_flush 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_enabled 0660 system system
 /sys/bus/iio/devices/iio:device* hwfifo_watermark 0660 system system
