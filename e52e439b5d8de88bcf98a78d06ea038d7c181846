@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "6c8211e9_4dc04dbc",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-11-24T18:29:23Z",
+      "side": 1,
+      "message": "Please sort the new entries under appropriate sections. Like, there\u0027s a section for accelerometer, but these new in_accel entries are under the common sensor section.",
+      "revId": "e52e439b5d8de88bcf98a78d06ea038d7c181846",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
