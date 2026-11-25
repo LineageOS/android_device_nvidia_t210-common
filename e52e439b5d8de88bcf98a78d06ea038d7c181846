@@ -34,6 +34,24 @@
       "parentUuid": "6c8211e9_4dc04dbc",
       "revId": "e52e439b5d8de88bcf98a78d06ea038d7c181846",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a4750649_342b9622",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 3
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-11-25T21:02:52Z",
+      "side": 1,
+      "message": "This does look fine now, but the entire change might be obsoleted once the kernel abi is standardized.",
+      "parentUuid": "baa31de7_6ab2d09e",
+      "revId": "e52e439b5d8de88bcf98a78d06ea038d7c181846",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
